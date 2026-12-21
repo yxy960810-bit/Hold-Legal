@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>持物 / Hold 支持</title>
+  <style>
+    :root { color-scheme: light; --ink: #1e2416; --muted: #68705e; --paper: #f8f5eb; --card: #fffdf7; --line: #e5dfcf; --accent: #9cc84d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+    h1 { font-size: clamp(30px, 7vw, 48px); letter-spacing: -.04em; margin: 0 0 8px; }
+    h2 { font-size: 21px; margin-top: 36px; }
+    h3 { font-size: 17px; margin-top: 24px; }
+    p, li { color: var(--muted); }
+    .meta { padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+    .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; color: var(--ink); background: color-mix(in srgb, var(--accent) 22%, white); font-size: 13px; }
+    section { padding-top: 8px; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 42px 0; }
+    a { color: #55752b; }
+  </style>
+</head>
+<body>
+<main>
+  <span class="badge">持物 / Hold</span>
+  <h1>支持</h1>
+  <p class="meta">更新日期：2026-12-19 · 版本：1.0.0 及之后版本</p>
+
+  <section>
+    <h2>中文</h2>
+    <h3>数据在哪里？</h3>
+    <p>默认只在本机。你可以随时导出 JSON；如果主动开启 iCloud 同步，账本会保存到你自己的 iCloud。</p>
+
+    <h3>为什么不读取我的银行或邮箱账单？</h3>
+    <p>持物不做第三方账单导入，也不连接网银。订阅和金额由你手动录入，实际扣款仍由服务商处理。</p>
+
+    <h3>如何取消某个订阅？</h3>
+    <p>持物只做记录，不会替你取消。请打开对应 App 或服务商网页完成取消，再在持物中暂停订阅，避免继续计入月供。</p>
+
+    <h3>为什么 App Store 搜索失败？</h3>
+    <p>搜索需要网络，并且可能受地区或网络环境影响。你仍可在「自定义链接与图标」中手动填写 App Store ID、URL Scheme 或图标地址。</p>
+
+    <h3>为什么汇率和实际扣款不同？</h3>
+    <p>汇率是参考信息，可能来自缓存或本地参考值；实际扣款以服务商和发卡行结算为准。</p>
+
+    <h3>如何导出或迁移？</h3>
+    <p>「我的 → 导出全部数据」生成 JSON；换机时在新设备使用「导入持物数据」，导入前会先预览并自动备份当前账本。</p>
+
+    <h3>如何删除全部数据？</h3>
+    <p>打开「我的 → 数据 → 删除全部账本数据」。确认后会清空本机订阅、归物、流水与预算，删除覆盖前备份和 iCloud 副本，并清理订阅提醒与持物写入的日历事件。此操作不可撤销，请先导出需要保留的 JSON；若其他设备仍保留旧副本，请在那台设备也执行删除或关闭同步。</p>
+
+    <h3>联系支持</h3>
+    <p>请提供 App 版本、iPhone 型号与 iOS 版本、复现步骤；如涉及导入或导出，请只提供脱敏后的示例。不要发送网银密码、完整卡号、身份证号或其他敏感凭据。</p>
+    <p>支持邮箱：[支持邮箱，待填写]</p>
+  </section>
+
+  <hr>
+
+  <section lang="en">
+    <h2>English</h2>
+    <h3>Where is my data?</h3>
+    <p>It stays on your device by default. You can export JSON at any time. If you enable iCloud sync, the ledger is stored in your own iCloud.</p>
+
+    <h3>Why doesn’t Hold read bank or email bills?</h3>
+    <p>Hold does not import third-party bills or connect to online banking. You enter subscriptions and amounts manually; the service provider handles charges.</p>
+
+    <h3>How do I cancel a subscription?</h3>
+    <p>Hold only records it. Cancel in the provider’s app or website, then pause the subscription in Hold so it stops counting toward your monthly total.</p>
+
+    <h3>Why did App Store search fail?</h3>
+    <p>Search requires a network connection and may depend on region or network conditions. You can still enter an App Store ID, URL Scheme, or icon URL under custom links.</p>
+
+    <h3>Why is the exchange rate different from my charge?</h3>
+    <p>The rate is a reference and may come from a cache or local fallback. Your provider and card issuer determine the final charge.</p>
+
+    <h3>How do I export or migrate?</h3>
+    <p>Use “Export all data” under My to create JSON. On a new device, use “Import Hold data”; the app previews the file and backs up the current ledger before replacing it.</p>
+
+    <h3>How do I delete all data?</h3>
+    <p>Open “My → Data → Delete all ledger data”. After confirmation, Hold clears the local subscriptions, holdings, entries, and budgets; removes the pre-replacement backup and the iCloud copy; and removes subscription reminders and calendar events created by Hold. This cannot be undone, so export any JSON you want to keep first. If another device still has an old copy, delete it there too or turn off sync on that device.</p>
+
+    <h3>Contact support</h3>
+    <p>Please include the app version, iPhone model and iOS version, reproduction steps, and a redacted sample if the issue involves import/export. Do not send online-banking passwords, full card numbers, government IDs, or other sensitive credentials.</p>
+    <p>Support email: [to be filled]</p>
+  </section>
+</main>
+</body>
+</html>
+

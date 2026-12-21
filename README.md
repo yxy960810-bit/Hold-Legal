@@ -1,2 +1,3 @@
-# Hold-Legal
-Public privacy policy and support pages for Hold / 持物
+# Hold / 持物 Legal
+
+Public privacy policy and support pages for Hold.
