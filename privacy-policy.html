@@ -41,14 +41,15 @@
     </ul>
 
     <h3>3. 截图识别与访问范围</h3>
-    <p>从 Build 19 起，你可通过系统照片选择器选择单张订阅或商品详情截图。持物仅在本机识别所选图片，不上传或保存原图、识别全文，也不会扫描整个相册。只有你确认保存的字段才会写入账本，并按你的同步设置处理。</p>
+    <p>从 Build 20 起，你可通过系统照片选择器一次选择最多 9 张订阅或商品详情截图。持物仅在本机逐张识别，不上传或保存原图、识别全文，也不会扫描整个相册。只有你确认保存的字段才会写入账本，并按你的同步设置处理。</p>
     <p>持物不会连接或读取你的邮箱、银行、信用卡、支付账户、第三方账单、CSV、PDF、EML 文件，或其他 App 的私有订阅明细。所有订阅和金额都由你手动录入或确认，实际扣款由服务商或 Apple 账户处理。</p>
 
     <h3>4. 网络请求</h3>
     <ul>
       <li>你主动搜索 App 时，向 Apple 的 <code>itunes.apple.com/search</code> 发送搜索词，以返回 App Store 搜索结果。</li>
       <li>向招商银行公开页面 <code>fx.cmbchina.com</code> 请求参考汇率，不提交账本内容。</li>
-      <li>根据你选择的服务域名请求公开 favicon 或远程图标。</li>
+      <li>根据你选择的服务域名，通过 <code>api.iowen.cn</code>、<code>logo.clearbit.com</code>、<code>icons.duckduckgo.com</code> 或 Google favicon 请求公开图标。</li>
+      <li>对能够匹配 App Store Bundle ID 的服务，向 <code>itunes.apple.com/lookup</code> 查询官方 App 图标，并加载 Apple 返回的图标 CDN 地址。</li>
       <li>你点击已关联的订阅图标时，尝试打开对应 App；失败时打开 App Store 产品页。</li>
     </ul>
     <p>这些第三方服务可能收到请求所需的网络信息（例如 IP 地址、请求时间和 User-Agent），但它们不会从持物获得你的账本内容。</p>
@@ -82,14 +83,15 @@
     </ul>
 
     <h3>3. Screenshot recognition and access</h3>
-    <p>Starting with Build 19, you can select one subscription or product screenshot using the system photo picker. Hold processes the selected image on your device. It does not scan your library, upload or retain the image, or upload or retain the full extracted text. Only fields you confirm are saved to your ledger and subject to your sync settings.</p>
+    <p>Starting with Build 20, you can select up to 9 subscription or product detail screenshots at once using the system photo picker. Hold processes them one by one on your device. It does not scan your library, upload or retain the images, or upload or retain the full extracted text. Only fields you confirm are saved to your ledger and subject to your sync settings.</p>
     <p>Hold does not connect to or read your email, bank, credit-card, or payment accounts; third-party bills or CSV, PDF, or EML files; or private subscription details belonging to other apps. You enter or confirm all subscription and amount information yourself. Charges are handled by the relevant service provider or Apple account.</p>
 
     <h3>4. Network requests</h3>
     <ul>
       <li>When you search for an app, Hold sends the search term to Apple’s <code>itunes.apple.com/search</code> endpoint.</li>
       <li>Hold requests reference rates from the public <code>fx.cmbchina.com</code> page without submitting ledger contents.</li>
-      <li>Hold requests public favicons or remote icons from service domains you select.</li>
+      <li>Hold requests public icons through <code>api.iowen.cn</code>, <code>logo.clearbit.com</code>, <code>icons.duckduckgo.com</code>, or Google favicon using the service domains you select.</li>
+      <li>When a matching App Store bundle ID is available, Hold queries <code>itunes.apple.com/lookup</code> for the official app artwork and loads Apple’s returned artwork CDN URL.</li>
       <li>When you tap a linked subscription icon, Hold tries to open the related app and falls back to the App Store product page.</li>
     </ul>
     <p>These third-party services may receive network information required for the request, such as IP address, request time, and User-Agent. They do not receive your ledger from Hold.</p>
