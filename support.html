@@ -37,7 +37,7 @@
     <p>从 Build 20 起，在「概览 → ＋ → 截图识别」一次可选择最多 9 张订阅或商品详情截图。每张生成一笔记录，逐笔核对类型、币种、金额与日期后再编辑保存；可删除识别不准的条目，也可裁掉无关内容后重新选择。</p>
 
     <h3>如何使用 AI 账本分析？</h3>
-    <p>从 Build 21 起，打开「概览 → AI 分析」。默认只在本机生成预览，不会自动发送数据。你可以选择豆包（火山方舟）、DeepSeek、Meta Muse 或 GPT（OpenAI），然后填写该服务专用的 API Key 和模型 ID；使用火山方舟时也可填写接入点。凭据只用于当前分析会话，关闭分析页面或让 App 退到后台即清空，持物不会保存或同步凭据或当前会话。</p>
+    <p>从 Build 21 起，打开「概览 → AI 分析」。默认只在本机生成预览，不会自动发送数据。你可以选择豆包（火山方舟）、DeepSeek、Meta Muse 或 GPT（OpenAI），然后填写该服务专用的 API Key 和模型 ID；使用火山方舟时也可填写接入点。API Key 只用于当前分析会话，关闭分析页面或让 App 退到后台即清空，持物不会保存或同步 API Key。服务商选择与模型 ID 偏好仅保存在本机；「显示名称」每次打开都默认关闭。以上偏好不写入账本，也不随 iCloud 同步。</p>
     <p>按订阅或买断筛选范围后，记录默认以代号展示；如你愿意，也可以选择显示名称。每次分析前，先检查预览中的数据摘要和分析问题，只有在你逐次确认后，持物才会直接发送给你所选服务。发送内容可能包括成本、金额、周期、使用次数、相对天数、分类等摘要，以及分析问题、模型标识和鉴权信息；不会发送备注、支付账户、截图、全量流水、账本文件或 Apple 登录信息。</p>
     <p>AI 结果是只读建议，不会自动改账，也不代表订阅已取消。请以账本和相应服务商为准；如需取消，仍需在服务商处操作。所选服务商可能处理和保存数据并收取费用，请自行查阅其隐私及费用政策。</p>
 
@@ -77,7 +77,7 @@
     <p>From Build 20, open Overview → + → Scan screenshot and select up to 9 subscription or product detail screenshots. Each image creates one entry. Review the type, currency, amount and date for each entry before saving. Remove unclear entries, or crop unrelated content and select again.</p>
 
     <h3>How do I use AI ledger analysis?</h3>
-    <p>Starting with Build 21, open Overview → AI Analysis. A preview is generated locally by default, and data is not sent automatically. Choose Doubao (Volcano Ark), DeepSeek, Meta Muse, or GPT (OpenAI), then enter the API key and model ID specific to that service; for Volcano Ark, you can enter an endpoint instead. Credentials are used only for the current analysis session and, together with the current session, are cleared when you close the analysis page or move the app to the background. Hold does not save or sync them.</p>
+    <p>Starting with Build 21, open Overview → AI Analysis. A preview is generated locally by default, and data is not sent automatically. Choose Doubao (Volcano Ark), DeepSeek, Meta Muse, or GPT (OpenAI), then enter the API key and model ID specific to that service; for Volcano Ark, you can enter an endpoint instead. The API key is used only for the current analysis session and is cleared when you close the analysis page or move the app to the background. Hold does not save or sync the API key. Your provider choice and model ID stay on this device only, while show-names defaults to off each time you open the page. These preferences are not written to the ledger or synced through iCloud.</p>
     <p>Filter the scope by subscriptions or one-time purchases. Records use code names by default, and you can choose to show their names. Before each analysis, review the previewed data summary and question. Hold sends data directly to your selected service only after you confirm each request. The request may include the selected summary (such as cost, amount, billing cycle, usage count, relative days, and category), your analysis question, the model identifier, and authentication information. It does not include notes, payment accounts, screenshots, full transaction history, ledger files, or Sign in with Apple information.</p>
     <p>AI results are read-only suggestions. They do not automatically change the ledger and do not mean a subscription has been canceled. Verify the ledger and the relevant provider, and cancel with the provider if needed. The selected provider may process and retain data and may charge fees; review its privacy and fee policies yourself.</p>
 
