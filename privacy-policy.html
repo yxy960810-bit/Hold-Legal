@@ -24,7 +24,7 @@
 <main>
   <span class="badge">持物 / Hold</span>
   <h1>隐私政策</h1>
-  <p class="meta">生效日期：2026-12-25 · 适用版本：1.0.0 及之后版本<br>
+  <p class="meta">生效日期：2026-12-25 · 更新日期：2026-12-29 · 适用版本：1.0.0 及之后版本<br>
   开发者：Xuyang Yuan（袁旭阳） · 联系邮箱：1457359944@qq.com</p>
 
   <section>
@@ -52,18 +52,23 @@
       <li>对能够匹配 App Store Bundle ID 的服务，向 <code>itunes.apple.com/lookup</code> 查询官方 App 图标，并加载 Apple 返回的图标 CDN 地址。</li>
       <li>你点击已关联的订阅图标时，尝试打开对应 App；失败时打开 App Store 产品页。</li>
     </ul>
-    <p>这些第三方服务可能收到请求所需的网络信息（例如 IP 地址、请求时间和 User-Agent），但它们不会从持物获得你的账本内容。</p>
+    <p>除第 5 节所述、经你预览并逐次确认后主动发送给所选 AI 服务的数据摘要外，这些第三方服务可能收到请求所需的网络信息（例如 IP 地址、请求时间和 User-Agent），但不会从持物获得你的账本内容。</p>
 
-    <h3>5. Apple 登录与 iCloud</h3>
+    <h3>5. 可选 AI 账本分析</h3>
+    <p>从 Build 21 起，你可以在「概览 → AI 分析」中选择是否使用 AI 分析账本。该功能默认只在本机生成预览；在你主动请求并确认前，不会向外部服务发送数据。你可选择豆包（火山方舟）、DeepSeek、Meta Muse 或 GPT（OpenAI），并由你填写所选服务专用的 API Key 与模型 ID（使用火山方舟时也可填写接入点）。上述凭据仅在当前分析会话中使用；关闭分析页面或让 App 退到后台时即清空，持物不会保存或同步凭据或当前会话。</p>
+    <p>你可以按订阅或买断筛选分析范围；记录默认以代号展示，也可选择显示名称。每次请求前，持物会先展示将要发送的数据摘要和分析问题，并在你逐次确认后，才会直接发送给你所选服务。发送内容包括所选数据摘要（例如成本、金额、周期、使用次数、相对天数、分类等）、你输入的分析问题、模型标识以及鉴权信息。若你使用家庭分摊，摘要还可能包含除自己外成员数与每人每月金额，用于计算净成本；不包含成员姓名或联系方式。持物不会发送备注、支付账户、截图、全量流水、账本文件或 Apple 登录信息。</p>
+    <p>所选服务商可能按其政策处理和保存发送的数据，并可能收取费用；请自行查阅其隐私政策和费用政策。分析结果仅为只读建议，持物不会据此自动修改账本；结果中提及取消方式，也不代表订阅已取消，你仍需在对应服务商处完成取消。</p>
+
+    <h3>6. Apple 登录与 iCloud</h3>
     <p>iCloud 同步是可选项。开启时，持物使用 Sign in with Apple 验证你的 Apple ID，并在设备钥匙串中保存同步所需的凭据。iCloud 中的数据由 Apple 按其条款和隐私政策处理。你可以随时在 App 内关闭同步，或删除 App 与 iCloud 数据。</p>
 
-    <h3>6. 数据用途</h3>
-    <p>账本数据只用于在你的设备上展示订阅、归物、流水、预算和报告；在你开启同步时，在属于你的 iCloud 中保存和恢复账本；以及在你主动操作时生成导出文件或系统日历事件。我们不出售、出租或向广告商分享账本数据。</p>
+    <h3>7. 数据用途</h3>
+    <p>账本数据只用于在你的设备上展示订阅、归物、流水、预算和报告；在你开启同步时，在属于你的 iCloud 中保存和恢复账本；在你主动操作时生成导出文件或系统日历事件；以及在你于「概览 → AI 分析」中预览并逐次确认后，将所选数据摘要发送给你选择的服务商以生成只读建议。我们不出售、出租或向广告商分享账本数据。</p>
 
-    <h3>7. 安全、保留与删除</h3>
+    <h3>8. 安全、保留与删除</h3>
     <p>持物使用系统文件保护保存本地账本，并可选启用面容 ID / 设备密码锁定与金额模糊。通过互联网传输的数据使用系统 HTTPS。本地数据保留到你删除账本、卸载 App 或清除设备数据；你也可以在「我的 → 数据 → 删除全部账本数据」中清空本机账本、覆盖前备份和 iCloud 副本，并清理订阅提醒与写入的日历事件。导出的 JSON 文件由你自行保管。</p>
 
-    <h3>8. 儿童、更新与联系</h3>
+    <h3>9. 儿童、更新与联系</h3>
     <p>持物不面向儿童收集个人信息，也不包含广告或社交功能。我们可能因功能或法规变化更新本政策，重大变化会在 App 内或发布页面提示。如有隐私问题、数据删除请求或安全报告，请联系：1457359944@qq.com。</p>
   </section>
 
@@ -94,18 +99,23 @@
       <li>When a matching App Store bundle ID is available, Hold queries <code>itunes.apple.com/lookup</code> for the official app artwork and loads Apple’s returned artwork CDN URL.</li>
       <li>When you tap a linked subscription icon, Hold tries to open the related app and falls back to the App Store product page.</li>
     </ul>
-    <p>These third-party services may receive network information required for the request, such as IP address, request time, and User-Agent. They do not receive your ledger from Hold.</p>
+    <p>Except for the data summary you preview and confirm for the selected AI service under Section 5, these third-party services may receive network information required for the request, such as IP address, request time, and User-Agent. They do not otherwise receive your ledger from Hold.</p>
 
-    <h3>5. Apple sign-in and iCloud</h3>
+    <h3>5. Optional AI ledger analysis</h3>
+    <p>Starting with Build 21, you can choose whether to use AI ledger analysis from Overview → AI Analysis. The feature generates a preview locally by default and does not send data to an external service until you make a request and confirm it. You can choose Doubao (Volcano Ark), DeepSeek, Meta Muse, or GPT (OpenAI), and enter the API key and model ID specific to that service; for Volcano Ark, you can enter an endpoint instead. These credentials are used only for the current analysis session. They and the current session are cleared when you close the analysis page or move the app to the background, and Hold does not save or sync them.</p>
+    <p>You can filter the scope by subscriptions or one-time purchases. Records are shown with code names by default, and you can choose to show their names. Before each request, Hold previews the data summary and analysis question to be sent and sends them directly to your selected service only after your separate confirmation for that request. The request includes the selected data summary (for example, cost, amount, billing cycle, usage count, relative days, and category), your analysis question, the model identifier, and authentication information. If you use family sharing, the summary may also include the number of other members and the amount each pays per month to calculate your net cost; it does not include member names or contact details. Hold does not send notes, payment accounts, screenshots, full transaction history, ledger files, or Sign in with Apple information.</p>
+    <p>The selected provider may process and retain the sent data under its policies and may charge fees; review its privacy and fee policies yourself. Results are read-only suggestions. Hold does not automatically change the ledger based on them, and a suggestion that mentions how to cancel does not mean the subscription has been canceled; you must still cancel with the relevant provider.</p>
+
+    <h3>6. Apple sign-in and iCloud</h3>
     <p>iCloud sync is optional. When enabled, Hold uses Sign in with Apple to verify your Apple ID and stores the credentials needed for sync in the device Keychain. Data in iCloud is processed by Apple under Apple’s terms and privacy policy. You can turn sync off in the app at any time, or delete the app and its iCloud data.</p>
 
-    <h3>6. How data is used</h3>
-    <p>Ledger data is used only to display your subscriptions, holdings, transactions, budgets, and reports on your device; save and restore the ledger in your own iCloud when you enable sync; and create export files or calendar events when you explicitly ask. We do not sell, rent, or share ledger data with advertisers.</p>
+    <h3>7. How data is used</h3>
+    <p>Ledger data is used only to display your subscriptions, holdings, transactions, budgets, and reports on your device; save and restore the ledger in your own iCloud when you enable sync; create export files or calendar events when you explicitly ask; and send the selected data summary to your chosen provider to generate read-only suggestions after you preview it and confirm each request in Overview → AI Analysis. We do not sell, rent, or share ledger data with advertisers.</p>
 
-    <h3>7. Security, retention, and deletion</h3>
+    <h3>8. Security, retention, and deletion</h3>
     <p>Hold uses system file protection for the local ledger and optionally supports Face ID / device-passcode lock and amount blurring. Data transmitted over the internet uses system HTTPS. Local data remains until you delete the ledger, uninstall the app, or erase the device. You can also use “My → Data → Delete all ledger data” to clear the local ledger, pre-replacement backups, and the iCloud copy, and to remove subscription reminders and calendar events created by Hold. Exported JSON files are under your control.</p>
 
-    <h3>8. Children, changes, and contact</h3>
+    <h3>9. Children, changes, and contact</h3>
     <p>Hold does not knowingly collect personal information from children and contains no ads or social features. We may update this policy when features or regulations change. Material changes will be communicated in the app or on the public policy page. For privacy questions, deletion requests, or security reports, contact: 1457359944@qq.com.</p>
   </section>
 </main>
